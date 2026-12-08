@@ -1,5 +1,7 @@
 # QR Code Generator
 
+![QR Code Generator preview](./preview.png)
+
 A comprehensive React-based QR Code Generator with advanced features for customization, batch generation, and more.
 
 ![React](https://img.shields.io/badge/React-18.2.0-blue?logo=react)
